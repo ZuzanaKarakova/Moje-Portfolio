@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Fleur+De+Leah&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+
+:root{
+    --pozadie1: rgba(255, 252, 227, 1);
+    --pozadie2: rgba(244, 217, 164, 1);
+    --tlacidla: rgba(167, 104, 108, 1);
+    --text: rgba(47, 22, 31, 1);
+}
+
