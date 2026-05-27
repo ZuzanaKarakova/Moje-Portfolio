@@ -7,3 +7,233 @@
     --text: rgba(47, 22, 31, 1);
 }
 
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    }
+    body{
+    font-family:'Fraunces', serif;
+    background: var(--pozadie1);
+    color:var(--text);
+    }
+    /* Navigácia */
+    header{
+    background:#FFF4E3;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    border-bottom:1px solid #e7d5bd;
+    }
+    .navbar{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    }
+    .logo{
+    font-family:'Fleur De Leah', cursive;
+    font-size:50px;
+    color:#A7686C;
+    }
+    .nav-links{
+    display:flex;
+    list-style:none;
+    gap:30px;
+    }
+    .nav-links a{
+    text-decoration:none;
+    color:#2F1626;
+    font-family:'Itim', cursive;
+    font-size:20px;
+    transition:0.3s;
+    }
+    .nav-links a:hover{
+    color:#A7686C;
+    }
+    /* Hero */
+    .hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:60px;
+    padding:100px 10%;
+    }
+    .hero-text{
+    max-width:500px;
+    }
+    .hero-text h2{
+    font-size:80px;
+    margin-bottom:20px;
+    }
+    .hero-text p{
+    margin-bottom:20px;
+    line-height:1.8;
+    }
+    .hero-text h3{
+    margin-bottom:10px;
+    }
+    .btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 28px;
+    background:#A7686C;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    transition:0.3s;
+    }
+    .btn:hover{
+    background:#2F1626;
+    }
+    .hero-image img{
+    width:350px;
+    border-radius:20px;
+    }
+    /* Sekcie */
+    section{
+    padding:100px 10%;
+    }
+    .section-title{
+    text-align:center;
+    margin-bottom:60px;
+    }
+    .section-title h2{
+    font-size:50px;
+    margin-bottom:20px;
+    }
+    /* O mne */
+    .about-content{
+    display:flex;
+    align-items:center;
+    gap:50px;
+    flex-wrap:wrap;
+    }
+    .about-image img{
+    width:350px;
+    border-radius:20px;
+    }
+    .about-text{
+    flex:1;
+    }
+    .about-text p{
+    margin-bottom:20px;
+    line-height:1.8;
+    }
+    .about-text ul{
+    margin-top:20px;
+    padding-left:20px;
+    }
+    .about-text li{
+    margin-bottom:10px;
+    }
+    /* Projekty */
+    .projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    }
+    .card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.3s;
+    }
+    .card:hover{
+    transform:translateY(-10px);
+    }
+    .card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    }
+    .card-content{
+    padding:25px;
+    }
+    .card-content h3{
+    margin-bottom:15px;
+    }
+    .card-content p{
+    line-height:1.6;
+    margin-bottom:15px;
+    }
+    .card-content span{
+    color:#A7686C;
+    font-weight:bold;
+    }
+    /* Paleta */
+    .colors{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    }
+    .color-box{
+    width:180px;
+    height:180px;
+    border-radius:20px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+    }
+    .dark{
+    color:white;
+    }
+    .fonts{
+    margin-top:60px;
+    text-align:center;
+    }
+    .fonts h3{
+    margin-bottom:30px;
+    }
+    .fraunces{
+    font-family:'Fraunces', serif;
+    font-size:35px;
+    }
+    .itim{
+    font-family:'Itim', cursive;
+    font-size:35px;
+    }
+    .fleur{
+    font-family:'Fleur De Leah', cursive;
+    font-size:50px;
+    }
+    /* Kontakt */
+    .contact{
+    text-align:center;
+    }
+    .contact-content p{
+    margin-bottom:20px;
+    line-height:1.8;
+    }
+    .contact-info{
+    margin:30px 0;
+    }
+    .thanks{
+    margin-top:40px;
+    font-style:italic;
+    }
+    /* Responsive */
+    @media(max-width:900px){
+    .hero{
+    flex-direction:column;
+    text-align:center;
+    }
+    .about-content{
+    flex-direction:column;
+    }
+    .navbar{
+    flex-direction:column;
+    gap:20px;
+    }
+    .nav-links{
+    flex-wrap:wrap;
+    justify-content:center;
+    }
+    }
