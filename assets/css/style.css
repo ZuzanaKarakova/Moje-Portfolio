@@ -20,11 +20,11 @@
     }
     /* Navigácia */
     header{
-    background:#FFF4E3;
-    position:sticky;
+    background:var(--pozadie2);
+    position: sticky;
     top:0;
     z-index:1000;
-    border-bottom:1px solid #e7d5bd;
+    border-bottom:1px solid var(--pozadie2);
     }
     .navbar{
     width:90%;
@@ -37,7 +37,7 @@
     .logo{
     font-family:'Fleur De Leah', cursive;
     font-size:50px;
-    color:#A7686C;
+    color:var(--text);
     }
     .nav-links{
     display:flex;
@@ -46,13 +46,13 @@
     }
     .nav-links a{
     text-decoration:none;
-    color:#2F1626;
+    color:var(--text);
     font-family:'Itim', cursive;
     font-size:20px;
     transition:0.3s;
     }
     .nav-links a:hover{
-    color:#A7686C;
+    color:var(--tlacidla);
     }
     /* Hero */
     .hero{
@@ -61,10 +61,11 @@
     align-items:center;
     justify-content:center;
     gap:60px;
-    padding:100px 10%;
+    padding:70px 10%;
     }
     .hero-text{
     max-width:500px;
+    text-align:center;
     }
     .hero-text h2{
     font-size:80px;
@@ -81,22 +82,28 @@
     display:inline-block;
     margin-top:20px;
     padding:14px 28px;
-    background:#A7686C;
-    color:white;
+    background:var(--tlacidla);
+    color:var(--text);
     text-decoration:none;
     border-radius:10px;
     transition:0.3s;
     }
     .btn:hover{
-    background:#2F1626;
+    background:var(--text);
     }
     .hero-image img{
     width:350px;
-    border-radius:20px;
+    height:350px;
+    object-fit:cover;
+    border-radius:50%;
     }
     /* Sekcie */
     section{
+    background: var(--pozadie2);
+    border-radius:30px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.08);
     padding:100px 10%;
+    margin:40px 0;
     }
     .section-title{
     text-align:center;
@@ -114,8 +121,11 @@
     flex-wrap:wrap;
     }
     .about-image img{
-    width:350px;
-    border-radius:20px;
+    width:280px;
+    height:280px;
+    object-fit:cover;
+    border-radius:50%;
+    transform:rotate(-90deg);
     }
     .about-text{
     flex:1;
@@ -138,10 +148,10 @@
     gap:30px;
     }
     .card{
-    background:white;
+    background:var(--pozadie1);
     border-radius:20px;
     overflow:hidden;
-    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    box-shadow:0 5px 15px var(--pozadie2);
     transition:0.3s;
     }
     .card:hover{
@@ -163,7 +173,7 @@
     margin-bottom:15px;
     }
     .card-content span{
-    color:#A7686C;
+    color:var(--text);
     font-weight:bold;
     }
     /* Paleta */
@@ -183,7 +193,7 @@
     font-weight:bold;
     }
     .dark{
-    color:white;
+    color:var(--pozadie1);
     }
     .fonts{
     margin-top:60px;
